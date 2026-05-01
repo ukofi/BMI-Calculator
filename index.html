@@ -2,33 +2,45 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <title>BMI Calculator</title>
   </head>
   <body>
-    <div class="bmi-container" id="bmi-container">
-      <h1>Body Mass Index (BMI) Calculator</h1>
-      <div class="input-group">
-        <label for="weight">Your Weight (kg):</label>
-        <input type="number" id="weight" placeholder="Enter your weight" />
-      </div>
-      <div class="input-group">
-        <label for="height">Your Height (cm):</label>
-        <input type="number" id="height" placeholder="Enter your height" />
-      </div>
-      <button id="calculate-btn">Calculate BMI</button>
-      <div id="result">
-        <label for="height">Your Height (cm):</label>
-        <input type="number" id="height" placeholder="Enter your height" />
-      </div>
+    <div class="container">
+      <h1 class="heading">Body Mass Index (BMI) Calculator</h1>
 
-      <div id="weight-condition">
-        <label for="weight-condition">Your Weight Condition:</label>
-        Your weight condition will be displayed here.
-      </div>
+      <label for="weight">Your Weight (kg):</label>
+      <input
+        class="input"
+        type="number"
+        id="weight"
+        placeholder="Enter your weight in kg"
+        required
+        value="80"
+      />
+      <label for="height">Your Height (cm):</label>
+      <input
+        class="input"
+        type="number"
+        id="height"
+        placeholder="Enter your height in cm"
+        required
+        value="1.5"
+      />
+      <button class="btn" id="btn" type="submit">Calculate BMI</button>
+      <input
+        disabled
+        type="text"
+        class="input"
+        id="bmi-result"
+        placeholder="Your BMI will appear here"
+      />
+      <h4 class="info-text">
+        Weight Condition: <span id="weight-condition">this is a span</span>
+      </h4>
     </div>
-
     <script src="script.js"></script>
   </body>
 </html>
